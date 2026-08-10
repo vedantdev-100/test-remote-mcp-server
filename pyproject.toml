@@ -1,0 +1,19 @@
+[project]
+name = "test-remote-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sahil22Sharma", email = "sahil.s.sharma22@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=3.4.6",
+]
+
+[project.scripts]
+test-remote-mcp = "test_remote_mcp:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
